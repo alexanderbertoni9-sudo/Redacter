@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+app/__init__.py
+app/color.py
+app/main.py
+app/models.py
+app/ocr.py
+app/pdf_pipeline.py
+pdf_pseudo_redacter.egg-info/PKG-INFO
+pdf_pseudo_redacter.egg-info/SOURCES.txt
+pdf_pseudo_redacter.egg-info/dependency_links.txt
+pdf_pseudo_redacter.egg-info/requires.txt
+pdf_pseudo_redacter.egg-info/top_level.txt
+tests/test_api.py
+tests/test_pipeline.py
